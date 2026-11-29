@@ -1,0 +1,83 @@
+{
+  "name": "LIRAM",
+  "full_name": "Lab for Integrity and Reliability of Advanced Materials",
+  "institution": "The University of Texas at Arlington",
+  "institution_url": "https://www.uta.edu/",
+  "logo": "assets/uta-logo.png",
+  "description": "Research on the structural integrity and reliability of advanced materials across length scales.",
+  "profiles": [
+    {
+      "label": "Faculty Profile",
+      "url": "https://www.uta.edu/academics/faculty/profile?username=lins2"
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=ZQARjHcAAAAJ&hl=en"
+    },
+    {
+      "label": "ResearchGate",
+      "url": "https://www.researchgate.net/profile/Shiyao_Lin"
+    }
+  ],
+  "navigation": [
+    {
+      "label": "Home",
+      "slug": "home"
+    },
+    {
+      "label": "Research",
+      "slug": "research"
+    },
+    {
+      "label": "Awards",
+      "slug": "honors-and-awards"
+    },
+    {
+      "label": "Publications",
+      "slug": "publications"
+    },
+    {
+      "label": "Teaching",
+      "slug": "teaching"
+    },
+    {
+      "label": "Team",
+      "slug": "members"
+    },
+    {
+      "label": "Join",
+      "slug": "join"
+    },
+    {
+      "label": "Resources",
+      "slug": "resources"
+    },
+    {
+      "label": "Events",
+      "slug": "events"
+    }
+  ],
+  "research_topics": [
+    {
+      "label": "Composites",
+      "slug": "research/composites",
+      "image": "assets/original/b02ead251c0773e2.png"
+    },
+    {
+      "label": "Bio-inspired Damage-tolerant Materials",
+      "slug": "research/bio-inspired-damage-tolerant-materials",
+      "image": "assets/original/7aa2c187a62eed79.png"
+    },
+    {
+      "label": "Semiconductor Reliability",
+      "slug": "research/semiconductor-reliability",
+      "image": "assets/original/bc9b8f5f10a53a39.png"
+    }
+  ],
+  "hero": {
+    "image": "assets/original/f6301733b0eaad5c.jpg",
+    "alt": "LIRAM drop tower impact testing equipment with high-speed imaging",
+    "caption": "Drop tower impact testing",
+    "position": "50% 62%"
+  }
+}

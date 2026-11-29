@@ -1,0 +1,93 @@
+[
+  {
+    "slug": "home",
+    "title": "Lab for Integrity and Reliability of Advanced Materials (LIRAM)",
+    "content": "home.html",
+    "output": "index.html",
+    "source_url": "https://sites.google.com/umich.edu/shiyao-lin-uta/home"
+  },
+  {
+    "slug": "members",
+    "title": "Team",
+    "content": "members.html",
+    "output": "members.html",
+    "source_url": "https://sites.google.com/umich.edu/shiyao-lin-uta/members"
+  },
+  {
+    "slug": "facilities",
+    "title": "Facilities",
+    "content": "facilities.html",
+    "output": "facilities.html",
+    "source_url": "https://sites.google.com/umich.edu/shiyao-lin-uta/facilities"
+  },
+  {
+    "slug": "research",
+    "title": "Research",
+    "content": "research.html",
+    "output": "research.html",
+    "source_url": "https://sites.google.com/umich.edu/shiyao-lin-uta/research"
+  },
+  {
+    "slug": "research/composites",
+    "title": "Composites",
+    "content": "research--composites.html",
+    "output": "research/composites.html",
+    "source_url": "https://sites.google.com/umich.edu/shiyao-lin-uta/research/composites"
+  },
+  {
+    "slug": "research/bio-inspired-damage-tolerant-materials",
+    "title": "Bio-inspired Materials",
+    "content": "research--bio-inspired-damage-tolerant-materials.html",
+    "output": "research/bio-inspired-damage-tolerant-materials.html",
+    "source_url": "https://sites.google.com/umich.edu/shiyao-lin-uta/research/bio-inspired-damage-tolerant-materials"
+  },
+  {
+    "slug": "research/semiconductor-reliability",
+    "title": "Semiconductor Reliability",
+    "content": "research--semiconductor-reliability.html",
+    "output": "research/semiconductor-reliability.html",
+    "source_url": "https://sites.google.com/umich.edu/shiyao-lin-uta/research/semiconductor-reliability"
+  },
+  {
+    "slug": "publications",
+    "title": "Publications",
+    "content": "publications.html",
+    "output": "publications.html",
+    "source_url": "https://sites.google.com/umich.edu/shiyao-lin-uta/publications"
+  },
+  {
+    "slug": "honors-and-awards",
+    "title": "Awards",
+    "content": "honors-and-awards.html",
+    "output": "honors-and-awards.html",
+    "source_url": "https://sites.google.com/umich.edu/shiyao-lin-uta/honors-and-awards"
+  },
+  {
+    "slug": "teaching",
+    "title": "Teaching",
+    "content": "teaching.html",
+    "output": "teaching.html",
+    "source_url": ""
+  },
+  {
+    "slug": "join",
+    "title": "Join",
+    "content": "join.html",
+    "output": "join.html",
+    "source_url": ""
+  },
+  {
+    "slug": "resources",
+    "title": "Resources",
+    "content": "resources.html",
+    "output": "resources.html",
+    "source_url": ""
+  },
+  {
+    "slug": "events",
+    "title": "Events",
+    "content": "events.html",
+    "output": "events.html",
+    "source_url": ""
+  }
+]
