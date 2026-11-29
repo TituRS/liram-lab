@@ -28,7 +28,7 @@ Future commits to `main` rebuild and publish automatically. The workflow also of
 
 Official reference: [Custom GitHub Pages workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 
-This project has **not** been pushed to GitHub or publicly deployed. No repository destination was supplied.
+The public site is hosted on [GitHub Pages](https://titurs.github.io/liram-lab/). The source is maintained in [TituRS/liram-lab](https://github.com/TituRS/liram-lab).
 
 ## Navigation and new pages
 
