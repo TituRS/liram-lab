@@ -54,6 +54,7 @@ def shell(page,body,prefix):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(page_title)}</title>
 {canonical}
+<meta name="google-site-verification" content="0NEqJBpU5R6aJVEdxVp_CEaxbAfIN-lmyyEWDQths08" />
 <meta name="description" content="{esc(site['description'])}"><meta name="theme-color" content="#062247">
 <link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{prefix}assets/styles.css?v=2"></head>
 <body class="page-{esc(page['slug'].replace('/','-'))}">
