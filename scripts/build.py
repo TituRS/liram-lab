@@ -15,6 +15,10 @@ pages=json.loads((ROOT/'content/pages.json').read_text(encoding='utf-8'))
 by_slug={p['slug']:p for p in pages}
 esc=lambda s:html.escape(str(s),quote=True)
 
+def canonical_url(page):
+    path = '' if page['slug'] == 'home' else page['output']
+    return site['public_url'] + path
+
 def url(slug,prefix): return prefix+by_slug[slug]['output']
 def links(items,prefix,cls=''):
     return ''.join(f'<a class="{cls}" href="{esc(url(i["slug"],prefix))}">{esc(i["label"])}</a>' for i in items)
@@ -39,10 +43,17 @@ def shell(page,body,prefix):
         heading=''
         h=site['hero']
         hero=f'''<section class="hero" aria-labelledby="home-title"><img class="hero-image" src="{prefix}{esc(h['image'])}" alt="{esc(h['alt'])}" style="object-position:{esc(h['position'])}" fetchpriority="high"><div class="hero-copy"><h1 id="home-title">{esc(title)}</h1><p>{esc(site['institution'])}</p><a href="#research-areas" class="hero-link">Explore our research <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div><span class="hero-caption">{esc(h['caption'])}</span></section>'''
-    # Source title is retained verbatim in the page catalogue and body headings.
+    if page['slug'] == 'home':
+        page_title = f"{site['name']} | Dr. Shiyao Lin's Research Group at UT Arlington"
+    else:
+        page_title = f"{title} | {site['name']} at UT Arlington"
+    canonical = ''
+    if page['slug'] in by_slug:
+        canonical = f'<link rel="canonical" href="{esc(canonical_url(page))}">'
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(site['name'])} | {esc('Home' if page['slug']=='home' else title)}</title>
+<title>{esc(page_title)}</title>
+{canonical}
 <meta name="description" content="{esc(site['description'])}"><meta name="theme-color" content="#062247">
 <link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{prefix}assets/styles.css?v=2"></head>
 <body class="page-{esc(page['slug'].replace('/','-'))}">
@@ -76,6 +87,13 @@ for page in pages:
 
 shutil.copytree(ROOT/'assets',OUT/'assets',dirs_exist_ok=True)
 (OUT/'.nojekyll').touch()
+sitemap_entries = '\n'.join(f'  <url><loc>{esc(canonical_url(page))}</loc></url>' for page in pages)
+(OUT/'sitemap.xml').write_text(
+    '<?xml version="1.0" encoding="UTF-8"?>\n'
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    f'{sitemap_entries}\n</urlset>\n',
+    encoding='utf-8',
+)
 notfound={'slug':'not-found','title':'Page not found','source_url':'https://sites.google.com/umich.edu/shiyao-lin-uta/home'}
 # A root-relative 404 needs the deployment base for a project Pages site.
 base=os.environ.get('PAGES_BASE_PATH','').rstrip('/')+'/'

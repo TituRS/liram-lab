@@ -4,7 +4,8 @@
   "institution": "The University of Texas at Arlington",
   "institution_url": "https://www.uta.edu/",
   "logo": "assets/uta-logo.png",
-  "description": "Research on the structural integrity and reliability of advanced materials across length scales.",
+  "public_url": "https://titurs.github.io/liram-lab/",
+  "description": "LIRAM is Dr. Shiyao Lin's research group at UT Arlington. We study the structural integrity and reliability of advanced materials across length scales.",
   "profiles": [
     {
       "label": "Faculty Profile",
